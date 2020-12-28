@@ -155,13 +155,13 @@ By forest name, as Forest-`forest-name`:
 
 Not sure this is useful or maintained these days.
 
-###### events
+##### events
 
 Obvious stuff, like
 
     hung
 
-###### trace events
+##### trace events
 
 per trace event
 
@@ -202,13 +202,9 @@ Default time bucket is minutes.  If you look at ParseState.pm for `$_event_info`
 
 Is journal lag due to disk (count).  The label explains it, no_dump means no file with the lines is needed (it's just a stat), and op is the operator.  There's at least sum, count, max, avg.  The label should specify op and units if any.
 
-#### extracted stats
+#### plotting
 
-Stuff pulled out of messages like
+See 
 
-    mem-anon-mb
-    mem-anon-p
-
-#### derived stats
-
+#### extracting
 
