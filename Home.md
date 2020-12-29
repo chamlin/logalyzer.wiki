@@ -55,7 +55,7 @@ By default, a subdirectory called logalyzer-out gets created, and output goes th
 
 ### stderr
 
-You get a listing like the below.
+You get output during the run as below.
 
 Key is just input file and node name (identical run this way).
 
@@ -120,7 +120,9 @@ In the directory with the log files is
 
 which is, as it says.
 
-#### log lines
+#### Files containing classified log lines
+
+In logalyzer-out
 
 ##### format
 
@@ -134,7 +136,7 @@ So:
 
 ##### log levels
 
-Lines will be saved in order to files per log level (> Info):
+Lines will be saved, in order, to files per log level (> Info):
 
     Warning
     Notice
@@ -145,7 +147,7 @@ Lines are saved to files for each message found.  For example
 
     XDMP-LEXVAL
 
-Note that a line could be in *both* a log-level file and a message-code file.
+Note that a line could be in more than one file; for example, *both* a log-level file and a message-code file.
 
 ##### forest files
 
@@ -157,9 +159,13 @@ Not sure this is useful or maintained these days.  I usually just move these or 
 
 ##### events
 
-Obvious stuff, like
+Obvious by name, like
 
     hung
+
+##### metrics
+
+memory, or merging, or whatever
 
 ##### trace events
 

@@ -10,7 +10,7 @@ Run it direct from the repo while in the logalyzer-out directory with the csv fi
 
     ~/git/logalyzer/logalyzer/do_plots.pl 
 
-If you have big logs and/or a log of nodes, this may take a while.
+If you have huge logs and/or a lot of nodes, this may take a while.
 
 If you want to 'zoom in' on a time range, you can specify a start and/or end:
 
@@ -37,4 +37,4 @@ You'll see the names of the pdfs being produced, for example:
 
     <Event-Rebalancer-State><Notice><SVC-EXTIME><SVC-SOCACC><Warning><XDMP-FORESTERR><XDMP-INMMINDXFULL><XDMP-INMMLISTFULL><XDMP-INMMTRPLFULL>...
 
-and at the end a list of all the stats.
+and at the end a list of all the stats.  Not all stats create files of log lines; you'll get more plots than log files.
