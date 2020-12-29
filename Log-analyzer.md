@@ -209,4 +209,3 @@ Is journal lag due to disk (count).  The label explains it, no_dump means no fil
 #### plotting
 
 See https://github.com/chamlin/logalyzer/wiki/Plotting
-sdf
