@@ -153,7 +153,7 @@ By forest name, as Forest-`forest-name`:
 
     Forest-foo-JOBS-42
 
-Not sure this is useful or maintained these days.
+Not sure this is useful or maintained these days.  I usually just move these or delete them to declutter.
 
 ##### events
 
@@ -204,7 +204,4 @@ Is journal lag due to disk (count).  The label explains it, no_dump means no fil
 
 #### plotting
 
-See 
-
-#### extracting
-
+See https://github.com/chamlin/logalyzer/wiki/Plotting
