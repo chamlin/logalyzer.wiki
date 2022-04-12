@@ -47,4 +47,5 @@ Usually I will do this type of thing:
     - check anything wacky, look for correlations with noted problem times
     - 'zoom in' if needed, by time or node
   - If there is a particular time of interest, I'll look at the all-sorted file at that time to see all the nodes' logging at that time
-  
+  - Check for misc (unclassified) to see if anything missed/new needs to be handled.
+  - Check for sys.  Stack trace details can become detached and end up here.
