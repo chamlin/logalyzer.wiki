@@ -38,3 +38,11 @@ You'll see the names of the pdfs being produced, for example:
     <Event-Rebalancer-State><Notice><SVC-EXTIME><SVC-SOCACC><Warning><XDMP-FORESTERR><XDMP-INMMINDXFULL><XDMP-INMMLISTFULL><XDMP-INMMTRPLFULL>...
 
 and at the end a list of all the stats.  Not all stats create files of log lines; you'll get more plots than log files.
+
+## viewing
+
+Just open the svg files.  Chrome works fine, so on Mac
+
+    open -a 'Google Chrome' */*.svg
+
+Click on a particular call to zoom (unzoom on upper left), or search (upper right).
