@@ -45,6 +45,8 @@ The default is per-minute granularity for stats.
 
 Run it in the directory with the log files.
 
+Note that it keeps a bunch of file handles open.  If you have a big cluster with many forests, you might need to bump up the ulimit.
+
 ## output
 
 ### directory
