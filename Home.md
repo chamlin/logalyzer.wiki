@@ -26,7 +26,7 @@ Super rough, but since you may see it, ongoing-merges.pl.  Calculates the number
 
 If you have a bunch of files like node1, node2, etc., then
 
-    grep -H 2021 node* | perl -p -e "s/:/ /" | sort -k2,3 > all-sorted
+    grep -H 2027 node* | perl -p -e "s/:/ /" | sort -k2,3 > all-sorted
 
 creates a file all-sorted with all the lines sorted by timestamp, and with the file/node name in the line.
 
